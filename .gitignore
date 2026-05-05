@@ -1,0 +1,8 @@
+target/
+.gradle/
+*.class
+*.jar
+.idea/
+*.iml
+.DS_Store
+application-prod.properties
